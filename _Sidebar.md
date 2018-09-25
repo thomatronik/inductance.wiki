@@ -1,2 +1,2 @@
-Menu1
-Menu2
+* 
+* Menu2
